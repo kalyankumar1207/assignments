@@ -15,7 +15,7 @@ console.log(a);
 //Mutable data types
 
 let empData = {
-    "name": "Kalyan",
+    "name": "Kalyan Kumar",
     "id"  : 1290
 }
 empData.age = 27
@@ -38,3 +38,42 @@ let num2 = 10.62;
 console.log(typeof num1);
 console.log(typeof num2);
 
+
+//string => The Datatype that can store a collection od characters.
+//String should be stored always within the quotations: single quotes, double quotes, or backticks
+let str1 = 'Hello';
+
+
+let name1 = ' "Mr"  Kalyan Kumar';
+let name2 =  " 'Mr'  Kalyan Kumar";
+
+console.log(name1);
+console.log(name2);
+
+
+//backticks will be used to store the dynamic string.
+
+let firstName = "Sai";
+let lastName = "Kalyan";
+
+
+//normal way
+let empInfo = "Employee first name is "+firstName+", and last name is "+lastName;
+
+//with backticks
+
+let newEmpInfo = `Employee first name is ${firstName}, and last name is ${lastName}`;
+console.log(newEmpInfo);
+
+
+//boolean => A boolean represents the result of a condition in the form of true or false.
+let isJavascriptFun = true;
+let isSkyGreen = false;
+
+console.log(typeof isJavascriptFun);
+console.log(typeof isSkyGreen);
+
+
+//undefined
+//null
+symbol
