@@ -74,6 +74,48 @@ console.log(typeof isJavascriptFun);
 console.log(typeof isSkyGreen);
 
 
-//undefined
-//null
-symbol
+//undefined => undefined is variable that has been declared but not assigned to my value yet.
+
+let empAge;
+console.log(empAge);
+
+//null => null  represents a variable that has been declared and assigned a 'null' value intentionally.
+
+let salary = 100000;
+salary = null;
+console.log(salary);
+
+//symbol
+
+
+
+
+/******************************************** */
+/*********Non-Primitive-Datatypes*********** */
+/******************************************** */
+
+
+//object => object datatype represents a collection of key-value pairs stored together.
+
+
+//Before Object
+let empName = "Kumar";
+let empId = 1290;
+let visaStatus = true; 
+let city = "Hyderabad";
+let state = "Telangana" ;
+let country = "India";
+
+
+//After Object
+let empDataA = {
+    "name": "Kumar",
+    "id": 1290,
+    "visaStatus": true,
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "country": "India"
+};
+
+
+console.log(empDataA);
